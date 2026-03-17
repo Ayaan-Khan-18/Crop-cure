@@ -1,0 +1,112 @@
+{
+	"DOWNY_MILDEW_LEAF": {
+		"About_Disease": [
+			"Popular Name: Downy Mildew",
+			"1. Caused By: Peronospora viciae (a fungus-like organism)",
+			"2. Favorable Conditions:",
+			"Cool, moist conditions; high humidity",
+			"3. Symptoms:",
+			"Yellow spots on the upper surface of leaves",
+			"Grayish fungal growth on the underside",
+			"4. Impact:",
+			"Reduces photosynthesis, leading to stunted growth and lower yield",
+			"5. Prevention Tips:",
+			"Use resistant varieties",
+			"Avoid overhead irrigation",
+			"Ensure proper spacing for air circulation"
+		],
+		"home_remedy": [
+			"1. Spray diluted neem oil (5ml/liter) weekly.",
+			"2. Garlic extract spray (5 cloves in 1 liter water).",
+			"3. Baking soda + oil mix: 1 tsp baking soda + 1 tsp vegetable oil in 1 liter water.",
+			"4. Milk spray (1 part milk + 2 parts water) twice a week.",
+			"5. Onion extract spray (blend onion with water and strain)."
+		],
+		"chemical_solution": [
+			"1. Spray Metalaxyl-M 4% + Mancozeb 64% WP.",
+			"2. Apply Fosetyl-Aluminium 80% WP.",
+			"3. Copper Oxychloride 50% WP.",
+			"4. Dimethomorph 50% WP.",
+			"5. Cymoxanil + Mancozeb combination fungicide."
+		]
+	},
+	"LEAFMINNER_LEAF": {
+		"About_Disease": [
+			"Popular Name: Leafminer Damage",
+			"1. Caused By: Larvae of small flies",
+			"2. Favorable Conditions:",
+			"Warm weather with dense plant cover",
+			"3. Symptoms:",
+			"Winding white tunnels or blotches on leaves",
+			"4. Impact:",
+			"Affects photosynthesis; severe cases reduce growth",
+			"5. Prevention Tips:",
+			"Use yellow sticky traps",
+			"Avoid excessive nitrogen fertilization"
+		],
+		"home_remedy": [
+			"1. Neem oil spray weekly (5ml/liter).",
+			"2. Garlic + chili spray (blend, strain, and apply).",
+			"3. Remove and destroy affected leaves.",
+			"4. Aloe vera extract spray to improve leaf health.",
+			"5. Turmeric water spray (1 tsp turmeric in 1L water)."
+		],
+		"chemical_solution": [
+			"1. Abamectin 1.9% EC.",
+			"2. Spinosad 45% SC.",
+			"3. Cyromazine 75% WP.",
+			"4. Chlorantraniliprole 18.5% SC.",
+			"5. Lambda-cyhalothrin 5% EC."
+		]
+	},
+	"POWDERY_MILDEW": {
+		"About_Disease": [
+			"Popular Name: Powdery Mildew",
+			"1. Caused By: Erysiphe pisi (fungus)",
+			"2. Favorable Conditions:",
+			"Warm, dry conditions; poor air circulation",
+			"3. Symptoms:",
+			"White, powdery fungal growth on leaves and stems",
+			"4. Impact:",
+			"Weakens plant, reduces pod quality and yield",
+			"5. Prevention Tips:",
+			"Improve air circulation",
+			"Use resistant varieties",
+			"Remove infected debris"
+		],
+		"home_remedy": [
+			"1. Baking soda solution (1 tsp baking soda + few drops of soap in 1L water).",
+			"2. Milk spray (1 part milk + 2 parts water).",
+			"3. Apple cider vinegar spray (2 tbsp in 1 liter water).",
+			"4. Neem oil spray every 7 days.",
+			"5. Onion + garlic extract spray."
+		],
+		"chemical_solution": [
+			"1. Hexaconazole 5% SC.",
+			"2. Sulfur 80% WP.",
+			"3. Myclobutanil 10% WP.",
+			"4. Tebuconazole 25.9% EC.",
+			"5. Bupirimate 25% EC."
+		]
+	},
+	"Healthy": {
+		"About_Disease": [
+			"Popular Name: Healthy Leaf",
+			"1. Caused By: No infection; proper conditions maintained",
+			"2. Favorable Conditions:",
+			"Balanced temperature and humidity",
+			"3. Symptoms:",
+			"No signs of disease; green and firm leaves",
+			"4. Impact:",
+			"Maximum growth and productivity",
+			"5. Maintenance Tips:",
+			"Continue monitoring for early signs",
+			"Proper watering and spacing",
+			"Regular preventive sprays if needed"
+		],
+		"home_remedy": [
+			"No remedy needed \u2013 maintain good care and regular inspection."
+		],
+		"chemical_solution": ["No chemicals required for healthy leaves."]
+	}
+}

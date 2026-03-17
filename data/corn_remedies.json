@@ -1,0 +1,135 @@
+{
+    "Karat Daun": {
+        "About_Disease": [
+            "Popular Name: Common Rust of Corn1. Caused By: Puccinia sorghi (a rust fungus)",
+            "2. Favorable Conditions:",
+            "Cool to moderate temperatures (18\u201325\u00b0C)",
+            "High humidity or moist leaf surfaces",
+            "3. Symptoms:",
+            "Reddish-brown pustules on both sides of the leaves",
+            "Leaves may turn yellow and die prematurely",
+            "4. Impact:",
+            "Severe rust can reduce grain fill and plant productivity",
+            "5. Prevention Tips:",
+            "Use resistant hybrids",
+            "Proper plant spacing for air flow",
+            "Fungicide application if severe"
+        ],
+        "home_remedy": [
+            "1. Spray neem oil (5ml/liter water) every 7 days.",
+            "2. Apply garlic spray (5 cloves blended with 1 liter water).",
+            "3. Garlic Spray: Natural antifungal and antibacterial",
+            "4. Buttermilk Spray: Fermented solution helps suppress fungal growth",
+            "5. Wood Ash Dusting: Absorbs leaf moisture and stops spores",
+            "6. Compost Tea: Boosts beneficial microbes",
+            "7.Trichoderma Solution (bio-fungus from agri shops): Mix with water and spray"
+        ],
+        "chemical_solution": [
+            "1. Use Mancozeb 75% WP (2-3g/liter of water).",
+            "2. Apply Propiconazole 25% EC (1ml/liter of water).",
+            "3. Propiconazole 25% EC: Systemic fungicide, effective against rust",
+            "4. Hexaconazole 5% SC: Broad-spectrum",
+            "5. Tebuconazole 25.9% EC: Effective for rust and blight",
+            "6. Sulfur Dust or Wettable Sulfur: Prevents fungal spore germination",
+            "7. Carbendazim 50% WP: Controls early-stage rust"
+        ]
+    },
+    "Daun_Sehat": {
+        "About_Disease": [
+            "(English: Healthy Leaf)",
+            "1. Popular Name: Not a disease \u2014 it means \u201cHealthy Leaf\u201d",
+            "2. Caused By: Good conditions \u2014 no disease",
+            "3. Favorable Conditions:",
+            "Balanced temperature (20\u201330\u00b0C)",
+            "Moderate humidity (40\u201360%)",
+            "4. Symptoms:",
+            "No disease signs: green, strong, healthy leaves",
+            "5.Impact:",
+            "Maximum growth and yield",
+            "6. Maintenance Tips:",
+            "Balanced watering",
+            "Proper plant spacing",
+            "Disease monitoring and early care"
+        ],
+        "home_remedy": [
+            "No treatment needed \u2013 the leaf is healthy."
+        ],
+        "chemical_solution": [
+            "No chemicals required."
+        ]
+    },
+    "Bercak Daun": {
+        "About_Disease": [
+            "(English: Leaf Spot)",
+            "1. Popular Name: Corn Leaf Spot (often caused by Bipolaris maydis or Exserohilum turcicum)",
+            "2. Caused By: Fungal infection",
+            "3. Favorable Conditions:",
+            "Warm temperatures (25\u201330\u00b0C)",
+            "High humidity or wet leaves (due to rain or overhead irrigation)",
+            "4. Symptoms:",
+            "Small, round to oval brown or tan spots on leaves",
+            "Severe infection causes leaf drying and reduced photosynthesis",
+            "5. Impact:",
+            "Reduces plant vigor and crop yield",
+            "6. Prevention Tips:",
+            "Avoid overhead irrigation",
+            "Use resistant varieties",
+            "Crop rotation"
+        ],
+        "home_remedy": [
+            "1.Spray baking soda solution (1 tsp baking soda + 1 liter water).",
+            "2.Use compost tea weekly to increase plant immunity.",
+            "3.Neem Oil Spray (diluted): Natural antifungal",
+            "4.Garlic + Chili Extract Spray: Blend garlic & chili with water, strain, spray weekly",
+            "5.Turmeric Water Spray: 1 tsp turmeric + 1L water",
+            "6.Baking Soda Spray: 1 tsp baking soda + few drops of liquid soap + 1L water",
+            "7.Cow Urine Solution (Gomutra): 1:10 diluted, known in traditional farmin"
+        ],
+        "chemical_solution": [
+            "1.Spray Copper Oxychloride (3g/liter).",
+            "2.Use Chlorothalonil as per instructions (2-3g/liter).",
+            "3.Chlorothalonil 75% WP: Broad-spectrum fungicide",
+            "4.Zineb 75 WP: Good for foliar fungal diseases",
+            "5.Mancozeb 75% WP: Very effective, widely used",
+            "6.Copper Oxychloride 50% WP: Contact fungicide",
+            "7.Azoxystrobin + Difenoconazole mix: Systemic control"
+        ]
+    },
+    "Hawar Daun": {
+        "About_Disease": [
+            " (English: Leaf Blight)",
+            "1.Popular Name: Northern Corn Leaf Blight (NCLB)",
+            "2.Caused By: Exserohilum turcicum (fungus)",
+            "3.Favorable Conditions:",
+            "Wet, humid weather",
+            "Moderate to warm temperatures (20\u201330\u00b0C)",
+            "4.Symptoms:",
+            "Cigar-shaped gray or tan lesions on leaves",
+            "May join together, causing large dead areas",
+            "5.Impact:",
+            "Decreased photosynthesis and early leaf death",
+            "6.Prevention Tips:",
+            "Clean crop residue",
+            "Use resistant corn varieties",
+            "Monitor for early signs and spray if needed"
+        ],
+        "home_remedy": [
+            "1.Remove and destroy affected leaves.",
+            "2.Spray turmeric solution (1 tsp turmeric powder in 1 liter of water).",
+            "3.Baking Soda + Neem Oil Mix: 1 tsp baking soda + 1 tsp neem oil + 1L water",
+            "4.Whey Protein Spray: Natural antifungal properties",
+            "4.Onion + Garlic Juice Spray: Blend with water and apply",
+            "5.Aloe Vera Extract Spray: Antifungal and strengthens leaf health",
+            "6.Banana Peel Tea Spray: Soak banana peel in water for 24 hours, spray to improve immunity"
+        ],
+        "chemical_solution": [
+            "1.Spray Streptomycin Sulfate (200 ppm concentration).",
+            "2.Apply Carbendazim + Mancozeb (2g/liter of water).",
+            "3.Mancozeb 75% WP: Contact fungicide",
+            "4.Carbendazim + Mancozeb Mix: Dual-action fungicide",
+            "5.Copper Hydroxide 77% WP: For blight and bacterial issues",
+            "6.Metalaxyl + Mancozeb Combo: For preventive & curative action",
+            "7.Fluopyram + Tebuconazole: Modern dual-action fungicide"
+        ]
+    }
+}

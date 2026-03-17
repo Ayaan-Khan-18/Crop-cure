@@ -1,0 +1,92 @@
+[
+    {
+        "Disease": "DOWNY_MILDEW_LEAF",
+        "Expected Conditions": {
+            "Temperature (\u00b0C)": "15-22",
+            "Humidity (%)": "85-100"
+        },
+        "Preventive Actions": [
+            "Plant in well-drained soil",
+            "Avoid overhead irrigation",
+            "Use resistant varieties"
+        ],
+        "Things to Take Care": [
+            "Remove infected foliage",
+            "Improve air circulation",
+            "Avoid wet foliage overnight"
+        ],
+        "Homemade Solutions": [
+            "Garlic oil spray",
+            "Milk (1 part) + water (9 parts) weekly spray",
+            "Onion peel extract"
+        ],
+        "Chemical Solutions": [
+            "Apply Metalaxyl + Mancozeb",
+            "Use Dimethomorph 50% WP",
+            "Fosetyl-Al 80% WP"
+        ]
+    },
+    {
+        "Disease": "LEAFMINNER_LEAF",
+        "Expected Conditions": {
+            "Temperature (\u00b0C)": "20-30",
+            "Humidity (%)": "50-70"
+        },
+        "Preventive Actions": [
+            "Use yellow sticky traps",
+            "Introduce natural predators like parasitic wasps",
+            "Remove and destroy infested leaves"
+        ],
+        "Things to Take Care": [
+            "Avoid excessive nitrogen",
+            "Use reflective mulch",
+            "Do not overcrowd plants"
+        ],
+        "Homemade Solutions": [
+            "Neem oil + chili spray",
+            "Garlic + soap spray",
+            "Tomato leaf extract"
+        ],
+        "Chemical Solutions": [
+            "Use Abamectin 1.8% EC",
+            "Apply Spinosad 45% SC",
+            "Use Cyromazine 75% WP"
+        ]
+    },
+    {
+        "Disease": "POWDER_MILDEW_LEAF",
+        "Expected Conditions": {
+            "Temperature (\u00b0C)": "20-25",
+            "Humidity (%)": "40-60"
+        },
+        "Preventive Actions": [
+            "Avoid excess nitrogen fertilizer",
+            "Ensure good sunlight and air flow",
+            "Remove infected plant parts"
+        ],
+        "Things to Take Care": [
+            "Don't water leaves directly",
+            "Sterilize tools used on infected plants",
+            "Avoid planting too close together"
+        ],
+        "Homemade Solutions": [
+            "Milk (40%) + Water (60%) spray every 10 days",
+            "Baking soda + water + soap solution",
+            "Garlic + clove oil spray"
+        ],
+        "Chemical Solutions": [
+            "Use Sulfur 80% WP",
+            "Apply Myclobutanil 10% WP",
+            "Use Trifloxystrobin + Tebuconazole"
+        ]
+    },
+    {
+        "Disease": "FRESH_LEAF",
+        "Note": "This class represents healthy pea leaves. No treatment required.",
+        "Recommended Actions": [
+            "Keep monitoring for symptoms",
+            "Maintain ideal temperature and humidity",
+            "Apply preventive organic sprays occasionally"
+        ]
+    }
+]

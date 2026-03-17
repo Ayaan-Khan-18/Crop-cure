@@ -1,0 +1,92 @@
+[
+	{
+		"Disease": "Bercak Daun",
+		"Expected Conditions": {
+			"Temperature (\u00b0C)": "25-30",
+			"Humidity (%)": "60-80"
+		},
+		"Preventive Actions": [
+			"Ensure good air circulation between plants",
+			"Practice crop rotation with non-host crops",
+			"Use disease-resistant corn varieties"
+		],
+		"Things to Take Care": [
+			"Avoid overhead watering in the evening",
+			"Remove infected leaves immediately",
+			"Avoid excessive nitrogen fertilization"
+		],
+		"Homemade Solutions": [
+			"Neem oil spray every 7 days",
+			"Baking soda (1 tsp) + water (1 liter) weekly spray",
+			"Aloe vera extract + turmeric mix"
+		],
+		"Chemical Solutions": [
+			"Apply Chlorothalonil 75% WP",
+			"Use Mancozeb 75% WP",
+			"Use Copper Oxychloride 50% WP"
+		]
+	},
+	{
+		"Disease": "Karat Daun",
+		"Expected Conditions": {
+			"Temperature (\u00b0C)": "20-28",
+			"Humidity (%)": "70-90"
+		},
+		"Preventive Actions": [
+			"Plant rust-resistant varieties",
+			"Ensure adequate spacing between plants",
+			"Remove crop residues after harvest"
+		],
+		"Things to Take Care": [
+			"Avoid water stagnation",
+			"Monitor fields regularly during humid weather",
+			"Do not reuse infected seeds"
+		],
+		"Homemade Solutions": [
+			"Garlic extract spray weekly",
+			"Neem oil + baking soda mix",
+			"Chili-pepper leaf boil spray"
+		],
+		"Chemical Solutions": [
+			"Use Mancozeb 75% WP",
+			"Apply Propiconazole 25% EC",
+			"Spray with Tebuconazole 25.9% EC"
+		]
+	},
+	{
+		"Disease": "Hawar Daun",
+		"Expected Conditions": {
+			"Temperature (\u00b0C)": "26-32",
+			"Humidity (%)": "70-85"
+		},
+		"Preventive Actions": [
+			"Use certified seeds",
+			"Maintain field hygiene",
+			"Avoid waterlogging"
+		],
+		"Things to Take Care": [
+			"Remove and destroy infected plants",
+			"Avoid over-irrigation",
+			"Do not apply excess nitrogen"
+		],
+		"Homemade Solutions": [
+			"Neem + ginger extract spray",
+			"Soap water (biodegradable) weekly spray",
+			"Diluted apple cider vinegar spray"
+		],
+		"Chemical Solutions": [
+			"Spray Copper Hydroxide 77% WP",
+			"Use Streptomycin sulphate + Tetracycline",
+			"Apply Kasugamycin 3% SL"
+		]
+	},
+	{
+		"Disease": "Daun Sehat",
+		"Note": "This class represents healthy corn leaves. No treatment required.",
+		"Recommended Actions": [
+			"Continue preventive care practices",
+			"Monitor regularly for early disease signs",
+			"Use balanced fertilizers and proper irrigation"
+		]
+	}
+]

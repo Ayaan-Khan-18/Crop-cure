@@ -1,0 +1,48 @@
+/* Chatbot message styling */
+#chatWindow {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.bot-msg,
+.user-msg {
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 16px;
+  max-width: 80%;
+  clear: both;
+}
+
+.bot-msg {
+  background-color: #e9fbe8;
+  color: #2d7c3f;
+  text-align: left;
+  float: left;
+}
+
+.user-msg {
+  background-color: #d9edf7;
+  color: #31708f;
+  text-align: right;
+  float: right;
+}
+
+/* Chat input */
+#userInput {
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* Scrollbar custom (optional) */
+#chatBody::-webkit-scrollbar {
+  width: 6px;
+}
+
+#chatBody::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+#chatBody::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
